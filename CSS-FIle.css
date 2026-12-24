@@ -9,3 +9,14 @@ head {
     text-align: center;
     background-color: cadetblue;
 }
+
+button {
+    padding: 2%;
+    background-color: lightgray;
+}
+
+button:hover {
+    background-color: hotpink;
+    color: yellowgreen;
+    border-radius: 50px;
+}

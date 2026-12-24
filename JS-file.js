@@ -2,6 +2,6 @@ const button = document.getElementById("Priya");
 
 if (button) {
     button.addEventListener("click", () => {
-        window.locationlocation.href = "Know More.html";
+        window.location.href = "Know More.html";
     })
 }
