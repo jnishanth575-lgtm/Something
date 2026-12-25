@@ -11,4 +11,4 @@ git commit -m "Update website folder structure"
 git pull --rebase origin main
 git push origin main
 
-Remove-Item filename.html
+Remove-Item filename.html 

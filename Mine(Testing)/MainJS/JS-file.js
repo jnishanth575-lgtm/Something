@@ -5,3 +5,4 @@ if (button) {
         window.location.href = "SubHTML/KnowMore.html";
     })
 }
+ 
